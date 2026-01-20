@@ -58,4 +58,50 @@ Final result:
 ---
 
 ## 📂 Project Structure
+NutriVision/
+├── app.py
+├── analyzer.py
+├── ocr.py
+├── scorer.py
+├── advisor.py
+├── alternatives.py
+├── gym_advisor.py
+├── body_impact.py
+├── pdf_report.py
+├── assets/
+│ └── body.png
+├── requirements.txt
+├── README.md
 
+
+⚙️ Installation & Run
+
+1️⃣ Clone the repository
+
+```terminial
+git clone https://github.com/yadav148/NutriVision.git
+cd NutriVision
+
+2️⃣ Create virtual environment
+python -m venv venv
+venv\Scripts\activate
+3️⃣ Install dependencies
+pip install -r requirements.txt
+4️⃣ Run the app
+streamlit run app.py
+📄 PDF Report Feature
+
+After analyzing a product, you can:
+Click Generate PDF Report
+And a file NutriVision_Report.pdf will be generated.
+
+🎯 Use Cases
+-Gym & fitness users
+-Health-conscious people
+-Students learning AI + Data Analytics
+-Final year project demo
+
+👨‍💻 Author
+Made with ❤️ by (Avishkar yadav)
+
+⭐ If you like this project, give it a star on GitHub!
